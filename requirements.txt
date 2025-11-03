@@ -1,0 +1,11 @@
+torch
+torchvision
+transformers
+pillow
+scikit-learn
+matplotlib
+seaborn
+tqdm
+pycocotools
+requests
+numpy
